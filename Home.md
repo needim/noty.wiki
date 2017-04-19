@@ -1,5 +1,7 @@
 ## Hi
 
+NOTY is a dependency-free notification library.
+
 > If you want to contribute I would be very pleased. Thank you!
 
 * [Installation & Features](https://github.com/needim/noty/wiki/1)-Installation-&-Features)
