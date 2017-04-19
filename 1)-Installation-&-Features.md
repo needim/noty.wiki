@@ -78,5 +78,3 @@ new Noty({
     ...
 }).show();
 ```
-
-Next; [Options & Defaults](/noty/options.html)
