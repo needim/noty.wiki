@@ -1,14 +1,11 @@
-noty - jQuery Notification Plugin
-================================
+## Hi
 
-Documentation and examples are here [http://needim.github.com/noty/](http://needim.github.com/noty/)
+> If you want to contribute I would be very pleased. Thank you!
 
-noty is a jQuery plugin that makes it easy to create **alert**, **success**, **error** and **confirmation** messages as an alternative to the standard alert dialog. Each notification is added to a queue.
-
-The notifications can be positioned at the **top**, **bottom**, **centre**, **top left** or **top right**.
-
-There are lots of other options in the API to customise the **text**, **animation**, **speed**, **buttons** and **much more**.
-
-It also has various callbacks for the buttons, opening and closing the notifications, and queue control.
-
-More information is here [http://needim.github.com/noty/](http://needim.github.com/noty/).
+* [Installation & Features](https://github.com/needim/noty/wiki/1)-Installation-&-Features)
+* [Options & Defaults](https://github.com/needim/noty/wiki/2)-Options-&-Defaults)
+* [Types & Layouts](https://github.com/needim/noty/wiki/3)-Types-&-Layouts)
+* [Animations](https://github.com/needim/noty/wiki/4)-Animations)
+* [Web Push Notifications](https://github.com/needim/noty/wiki/5)-Web-Push-Notifications)
+* [Confirm Dialogs](https://github.com/needim/noty/wiki/6)-Confirm-Dialogs)
+* [API & Callbacks](https://github.com/needim/noty/wiki/7)-API-&-Callbacks)
