@@ -15,6 +15,9 @@
 
 ## Static Methods
 
+* [[closeAll]]
+* [[setMaxVisible]]
+
 ## Instance Methods
 
 * [[show]]
