@@ -2,11 +2,11 @@
 
 ### Usage: Read Only
 
-### Get: `Object`
+__Get:__ `Object`
 
 * Returns a JavaScript Object containing two properties: show, and close.
 
-### Example:
+__Example:__
 
 ```js
 
