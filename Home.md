@@ -1,8 +1,6 @@
-## Hi
+![Noty](https://cdn.rawgit.com/needim/noty/blob/master/docs/_media/noty-v3-logo.png)
 
-NOTY is a dependency-free notification library.
-
-> If you want to contribute I would be very pleased. Thank you!
+> A dependency-free notification library.
 
 * [Installation & Features](https://github.com/needim/noty/wiki/1-Installation-&-Features)
 * [Options & Defaults](https://github.com/needim/noty/wiki/2-Options-&-Defaults)
