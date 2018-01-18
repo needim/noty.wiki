@@ -1,4 +1,4 @@
-![Noty](https://cdn.rawgit.com/needim/noty/blob/master/docs/_media/noty-v3-logo.png)
+![Noty](https://cdn.rawgit.com/needim/noty/tree/master/docs/_media/noty-v3-logo.png)
 
 > A dependency-free notification library.
 
