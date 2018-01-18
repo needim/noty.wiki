@@ -1,4 +1,4 @@
-* [[Installation]]
+* [Installation](#installation)
 * [[Options]]
 * [[Layouts]]
 * [[Animations]]
