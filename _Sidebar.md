@@ -13,4 +13,9 @@
 
 # API
 
-* [[API & Callbacks]]
+## Static Methods
+
+## Instance Methods
+
+* [[show]]
+* [[setText]]
