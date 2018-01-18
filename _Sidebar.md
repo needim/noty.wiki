@@ -18,6 +18,9 @@
 
 # API
 
+* [[API Summary]]
+* [[Callback Summary]]
+
 ## Static Methods
 
 * [[closeAll]]
