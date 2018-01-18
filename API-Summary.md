@@ -1,6 +1,6 @@
-# API & Callbacks
+## API Summary
 
-#### API Methods
+#### Instance Methods
 
 ```javascript
 var n = new Noty({text: 'Hi!'});
@@ -20,7 +20,7 @@ n.resume(); // Restarts the timeout
 > **setText()**, **setType()** and **setTheme()** methods doesn't override NOTY's options.<br>
 If you wanna override those values pass a second parameter as boolean **true**.
 
-#### API Static Methods
+#### Static Methods
 
 ```javascript
 Noty.closeAll(); // Closes all notifications
