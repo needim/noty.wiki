@@ -11,6 +11,11 @@
 * [[Web Push Notifications]]
 * [[Confirm Dialogs]]
 
+# Contribute
+
+* [[Contributing]]
+* [[Code of Conduct]]
+
 # API
 
 ## Static Methods
