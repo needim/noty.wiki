@@ -36,7 +36,7 @@
 
 ## Instance Properties
 
-* [[options]]
+* [[options|options-property]]
 * [[id]]
 * [[showing]]
 * [[shown]]
