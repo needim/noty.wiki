@@ -1,1 +1,7 @@
-If you want to contribute I would be very pleased. Thank you!
+* [[Installation]]
+* [[Options]]
+* [[Layouts]]
+* [[Animations]]
+* [[Web Push Notifications]]
+* [[Confirm Dialogs]]
+* [[API & Callbacks]]
