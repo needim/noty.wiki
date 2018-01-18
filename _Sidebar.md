@@ -18,4 +18,28 @@
 ## Instance Methods
 
 * [[show]]
+* [[close]]
 * [[setText]]
+* [[setType]]
+* [[setTheme]]
+* [[setTimeout]]
+* [[stop]]
+* [[resume]]
+
+## Instance Properties
+
+* [[options]]
+* [[id]]
+* [[showing]]
+* [[shown]]
+* [[closeTimer]]
+* [[closing]]
+* [[closed]]
+* [[killable]]
+* [[hasSound]]
+* [[soundPlayed]]
+* [[listeners]]
+* [[promises]]
+* [[barDom]]
+* [[layoutDom]]
+* [[progressDom]]
