@@ -4,7 +4,7 @@ Using with class names. (like animate.css)
 
 ```javascript
 new Noty({
-    text: 'NOTY - a jquery notification library!',
+    text: 'NOTY - Dependency-free notification library!',
     animation: {
         open: 'animated bounceInLeft', // Animate.css class names
         close: 'animated bounceOutLeft', // Animate.css class names
@@ -46,5 +46,5 @@ Example css animation;
 }
 ```
 
-> **JavaScript animations** are **deprecated**.
+> **jQuery animations** are **deprecated**.
 
